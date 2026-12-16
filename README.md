@@ -1,9 +1,9 @@
 # Hola, soy Paola 👋🏽
 
 ## Sobre mí 🙋🏽‍♀️
-Soy **diseñadora UX/UI y VX (Visitor Experience)**: diseño experiencias centradas en las personas, en pantallas y en espacios físicos, con foco en la usabilidad y la accesibilidad, y llevo cada idea a un prototipo que se puede probar.
+Soy **diseñadora UX/UI y VX (Visitor Experience)**: diseño experiencias centradas en las personas, en pantallas y en espacios físicos, con foco en la usabilidad y la accesibilidad, y llevo cada idea a un prototipo que se puede probar o a un espacio real.
 
-Gracias a mi formación previa en desarrollo full stack (React, JavaScript, Java y Spring Boot), entiendo cómo se construye lo que diseño y hablo el mismo idioma que los equipos técnicos. Aporto una mirada que une diseño y desarrollo.
+Gracias a mi base en desarrollo full stack, entiendo cómo se construye lo que diseño y hablo el mismo idioma que los equipos técnicos. Organizo la información para dispositivos y espacios (arquitectura de la información), trabajo con design systems y aporto una visión de conjunto: del concepto visual al componente programado.
 
 ## Diseño 👩🏽‍🎨
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
